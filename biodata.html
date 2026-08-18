@@ -1,48 +1,103 @@
 <!DOCTYPE html>
+<html lang="en">
 
 <head>
-    <title>
-        Biodata
-    </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e4dddd;
+        }
+
+        form {
+            background-color: #fafaf8;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(187, 179, 179, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="file"] {
+            width: 100%;
+
+        }
+    </style>
 </head>
 
 <body>
-    <form>
-        <h1 style="text-align: center;color :red;">BIODATA</h1>
-        <label>name:
+
+    <form id = "form" style="background-color: rgb(235, 230, 230);">
+        <h1 style="text-align: center;color :rgb(153, 64, 64);">BIODATA</h1>
+        <style>
+            form {
+                background-color: #8a7272;
+            }
+        </style>
+        <label>Name:
         </label>
-        <input type="text" placeholder="name">
+        <input id="name" type="text" placeholder="Name">
         <br>
-        <label>dob</label>
-        <input type="date" name="dob">
+        <label>Dob</label>
+        <input id = "dob" type="date" name="Dob">
         <br>
-        <label>gender</label>
-        <select name="gender">
-            <option>male</option>
-            <option>female</option>
+        <label>Gender</label>
+            <input id="male" type="radio" name="gender" value="male" id="male">
+            <label for="male">Male</label>
+            <input id="female" type="radio" name="gender" value="female" id="female">
+            <label for="female">Female</label>
+        <br>
+        <label>Email</label>
+        <input id="email" type="email" name="Email">
+        <br>
+        <label>Phone No</label>
+        <input id="phone" type="phone" name="Phone No">
+        <br>
+        <label>Address</label>
+        <textarea id="address" name="Address"> </textarea>
+        <br>
+        <label>Nationality</label>
+        <select id="nationality" name="Nationality">
+            <option>Indian</option>
+            <option>American</option>
+            <option>Canadian</option>
         </select>
         <br>
-        <label>email</label>
-        <input type="email" name="email">
-        <br>
-        <label>phone no</label>
-        <input type="number" name="phone no">
-        <br>
-        <label>address</label>
-        <textarea name="address"> </textarea>
-        <br>
-        <label>nationality</label>
-        <input type="textarea" name="nationality">
-        <br>
-        <label>marital status</label>
-        <select name="select">
-            <option>yes</option>
-            <option>no</option>
+        <label>Marital Status</label>
+        <select id="maritalStatus" name="Marital Status">
+            <option value="default">Select</option>
+            <option value="yes">yes</option>
+            <option value="no">no</option>
         </select>
 
         <br>
-        <label>profile photo</label>
-        <input type="file" name="photo" </form>
+        <label>Profile Photo</label>
+        <input id="photo" type="file" name="Photo">
+        <br><br>
+        <button id="submitBtn" onclick="submitForm()" type="submit">Submit</button>
+        <button id="resetBtn" onclick="resetForm()" type="reset">Reset</button>
+    </form>
+
+
+
 </body>
 
-</html>
+</html
